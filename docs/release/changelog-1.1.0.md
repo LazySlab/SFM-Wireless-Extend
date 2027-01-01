@@ -1,0 +1,3 @@
+- New: right-click an antenna with an empty hand to show its reach as a box, red for basic and teal for advanced. Right-click again to hide it. Only you see the box, and it follows the range set in the server config. A dimensional antenna covers the whole dimension, so it has no box.
+- The box shows distance only. Chunks claimed by another team stay out of reach even inside it.
+- New: a build for Minecraft 1.19.2 (Forge), with the same features as the other versions. Needs SFM 4.34.0 or newer.

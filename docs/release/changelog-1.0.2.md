@@ -1,0 +1,3 @@
+- Fixed: labelled blocks in unloaded chunks no longer get their chunk loaded every time a program runs. They are skipped until the chunk is loaded, and the manager's log says so. If a far-away machine should keep running while nobody is near, chunk-load it.
+- Fixed: the manager's "fix warnings" button deleted labels an antenna covers when their chunk was not loaded or was claimed by another team. Those labels now stay.
+- Works on older NeoForge versions: 21.1.50 or newer on 1.21.1, 26.1.2.29-beta or newer on 26.1.2.
