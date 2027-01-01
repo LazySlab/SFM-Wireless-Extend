@@ -1,0 +1,17 @@
+/.gradle/
+/build/
+/out/
+/run/
+/runs/
+*.log
+
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+/src/generated/resources/.cache/
+
+__pycache__/
+*.pyc
